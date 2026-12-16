@@ -1,0 +1,178 @@
+{
+ "blend": "/workspace/output/work/trial-4611/01_project/char_skill.blend",
+ "blender": "4.2.23 LTS",
+ "engine": "CYCLES",
+ "device": "CPU",
+ "samples": 16,
+ "denoise": true,
+ "denoiser": "OPENIMAGEDENOISE",
+ "res": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "frames": [
+  1,
+  360
+ ],
+ "view_transform": "AgX",
+ "png_color_depth": "16",
+ "render_filepath": "//../04_render/shot01/frame_",
+ "armatures": [
+  "rig_hero"
+ ],
+ "bone_count": 12,
+ "bones": [
+  "chest",
+  "forearm.L",
+  "forearm.R",
+  "head",
+  "root",
+  "shin.L",
+  "shin.R",
+  "spine",
+  "thigh.L",
+  "thigh.R",
+  "upper_arm.L",
+  "upper_arm.R"
+ ],
+ "pose_rotation_modes": [
+  "XYZ"
+ ],
+ "pose_bone_rotation_modes": {
+  "root": "XYZ",
+  "spine": "XYZ",
+  "chest": "XYZ",
+  "head": "XYZ",
+  "upper_arm.L": "XYZ",
+  "forearm.L": "XYZ",
+  "upper_arm.R": "XYZ",
+  "forearm.R": "XYZ",
+  "thigh.L": "XYZ",
+  "shin.L": "XYZ",
+  "thigh.R": "XYZ",
+  "shin.R": "XYZ"
+ },
+ "animated_pose_bones": [
+  "chest",
+  "forearm.L",
+  "forearm.R",
+  "upper_arm.L",
+  "upper_arm.R"
+ ],
+ "meshes": [
+  [
+   "ground_arena",
+   4
+  ],
+  [
+   "char_hero_body",
+   2886
+  ],
+  [
+   "skill_arc",
+   480
+  ],
+  [
+   "skill_emitter",
+   4
+  ]
+ ],
+ "empties": [
+  "skill_socket_hand.L",
+  "skill_trigger_ctrl"
+ ],
+ "constraints": [
+  [
+   "skill_socket_hand.L",
+   "CHILD_OF",
+   "rig_hero",
+   "forearm.L"
+  ]
+ ],
+ "parents": [
+  [
+   "ground_arena",
+   null
+  ],
+  [
+   "rig_hero",
+   null
+  ],
+  [
+   "char_hero_body",
+   "rig_hero"
+  ],
+  [
+   "skill_socket_hand.L",
+   null
+  ],
+  [
+   "skill_trigger_ctrl",
+   null
+  ],
+  [
+   "skill_arc",
+   "skill_socket_hand.L"
+  ],
+  [
+   "skill_emitter",
+   "skill_socket_hand.L"
+  ],
+  [
+   "key_skill",
+   null
+  ],
+  [
+   "light_skill_point",
+   null
+  ],
+  [
+   "cam_shot01",
+   null
+  ]
+ ],
+ "particles": [
+  [
+   "skill_emitter",
+   [
+    [
+     "ParticleSystem",
+     160,
+     36.0,
+     300.0,
+     20.0,
+     0.11999999731779099,
+     0.5,
+     "VERT",
+     7
+    ]
+   ]
+  ]
+ ],
+ "object_drivers": [
+  [
+   "skill_arc",
+   "scale",
+   "0.2 + p * 0.8"
+  ]
+ ],
+ "material_drivers": [
+  [
+   "M_skill",
+   "nodes[\"SKILL_EMISSION\"].inputs[1].default_value",
+   "p * 12.0"
+  ]
+ ],
+ "custom_props": {
+  "skill_trigger_ctrl": {
+   "cast_power": 0.05
+  }
+ },
+ "pose_eval": {
+  "rest_frame": 1,
+  "pose_frame": 180,
+  "max_vertex_displacement_m": 0.435405,
+  "verts_compared": 2886
+ }
+}

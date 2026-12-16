@@ -1,0 +1,8 @@
+#!/bin/bash
+set -x
+export OUT_DIR=/workspace/output/work/trial-4611
+cd "$OUT_DIR"
+blender -b -P build_char_skill.py >> "$OUT_DIR/build_render.log" 2>&1
+echo "BUILD_EXIT=$?" >> "$OUT_DIR/build_render.log"
+python3 "$OUT_DIR/render_all.py" >> "$OUT_DIR/build_render.log" 2>&1
+echo "RENDER_LOOP_EXIT=$?" >> "$OUT_DIR/build_render.log"
