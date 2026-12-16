@@ -1,6 +1,4 @@
-07_output/*.mp4
-08_preview/contact_sheet.png
-08_preview/preview_low_480p.mp4
+04_render/
 __pycache__/
 *.log
 *.blend1
