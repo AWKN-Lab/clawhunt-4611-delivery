@@ -1,0 +1,23 @@
+[
+ {
+  "res": "1920x1080",
+  "samples": 16,
+  "seconds": 154.8,
+  "png_bytes": 4521950,
+  "est_360_frames_h": 15.48
+ },
+ {
+  "res": "1920x1080",
+  "samples": 8,
+  "seconds": 109.4,
+  "png_bytes": 4670463,
+  "est_360_frames_h": 10.94
+ },
+ {
+  "res": "1920x1080",
+  "samples": 4,
+  "seconds": 97.2,
+  "png_bytes": 4775801,
+  "est_360_frames_h": 9.72
+ }
+]

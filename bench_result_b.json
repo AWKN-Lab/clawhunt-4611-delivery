@@ -1,0 +1,26 @@
+[
+ {
+  "res": "1280x720",
+  "samples": 16,
+  "adaptive": 0.05,
+  "seconds": 80.3,
+  "png_bytes": 2102656,
+  "est_360_h": 8.03
+ },
+ {
+  "res": "1280x720",
+  "samples": 8,
+  "adaptive": 0.05,
+  "seconds": 48.5,
+  "png_bytes": 2164721,
+  "est_360_h": 4.85
+ },
+ {
+  "res": "1600x900",
+  "samples": 8,
+  "adaptive": 0.05,
+  "seconds": 76.2,
+  "png_bytes": 3308898,
+  "est_360_h": 7.62
+ }
+]
