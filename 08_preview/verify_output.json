@@ -1,14 +1,14 @@
 {
- "blend": "/workspace/output/work/trial-4611/01_project/char_skill.blend",
+ "blend": "01_project/char_skill.blend",
  "blender": "4.2.23 LTS",
  "engine": "CYCLES",
  "device": "CPU",
- "samples": 16,
+ "samples": 8,
  "denoise": true,
  "denoiser": "OPENIMAGEDENOISE",
  "res": [
-  1920,
-  1080
+  1280,
+  720
  ],
  "fps": 24,
  "frames": [

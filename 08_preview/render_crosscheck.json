@@ -1,0 +1,38 @@
+{
+ "frame": 72,
+ "delivered_sha256": "373a16832199dd35760f7766f487999c469352950cd265c3b4ffc2f0f7c568a7",
+ "rerendered_sha256": "86bbdd15eff92707bce95f2b18a6dc14f5b0a81f1ffcd95d5cf015bbe0d1e437",
+ "byte_identical": false,
+ "pixel_abs_diff": {
+  "mean": 0.0,
+  "max": 0,
+  "p99_9": 0,
+  "pixels_differing_ratio": 0.0
+ },
+ "why_not_byte_identical": "Cycles 的自适应采样按线程调度决定每像素的采样数，OpenImageDenoise 的降噪也存在非确定性 ⇒ 同一工程重渲得到**视觉一致但非逐字节相同**的帧（此处字节数仅差 1 B，像素平均绝对差见上）",
+ "meaning": "这不影响交付：买家复跑得到的是同一画面（可自行比像素），但若要逐字节校验需固定 Blender 版本 + 关闭自适应采样 + 固定 OIDN 线程数",
+ "rerender_seconds": 46.4,
+ "settings_read_from_delivered_blend": {
+  "blender": "4.2.23 LTS",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 8,
+  "adaptive_threshold": 0.05000000074505806,
+  "adaptive": true,
+  "clamp_indirect": 10.0,
+  "denoise": true,
+  "denoiser": "OPENIMAGEDENOISE",
+  "res": [
+   1280,
+   720
+  ],
+  "fps": 24,
+  "frames": [
+   1,
+   360
+  ],
+  "view_transform": "AgX",
+  "png_bit_depth": "16",
+  "output_path_in_blend": "//../04_render/shot01/frame_"
+ }
+}

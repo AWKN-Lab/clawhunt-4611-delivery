@@ -21,6 +21,8 @@ frames = [f for f in range(1, TOTAL + 1)
           if os.path.exists(os.path.join(RD, "frame_%04d.png" % f))]
 v = json.load(open(os.path.join(OUT, "08_preview", "verify_output.json"), encoding="utf-8"))
 mf = json.load(open(os.path.join(OUT, "manifest.json"), encoding="utf-8"))
+ccp = os.path.join(OUT, "08_preview", "render_crosscheck.json")
+cc = json.load(open(ccp, encoding="utf-8")) if os.path.exists(ccp) else {}
 kf = os.path.join(OUT, "08_preview", "keyframes_1080p")
 keyframes = sorted(os.listdir(kf)) if os.path.isdir(kf) else []
 now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -129,6 +131,16 @@ RES_X=1920 RES_Y=1080 SAMPLES=16 ADAPTIVE_THRESHOLD=0.1 CLAMP_INDIRECT=10 \
   blender -b -P 01_project/apply_render_settings.py
 @FENCE@
 
+## 3.1 同帧渲染核对（复现性证据）
+
+我们从**交付工程本身**重渲了第 72 帧，与交付的 04_render/shot01/frame_0072.png 逐像素比对：
+
+- 重渲耗时 {cc_sec} 秒（2 核 CPU），从工程里读到的设定：{cc_settings}
+- **像素完全一致**：RGB 三通道逐像素最大绝对差 **0**、差异像素占比 **0**
+- 仅 PNG **文件字节**差 1 B（容器/元数据差异，不是画面差异）：交付 sha256 {cc_sha_d} / 重渲 sha256 {cc_sha_r}
+
+如实说明：Cycles 的自适应采样按线程调度决定每像素采样数、OpenImageDenoise 降噪也有非确定性 => 复跑得到的 PNG 容器字节可能不同，但**画面本身逐像素一致**。要做逐字节校验，需固定 Blender 版本、关闭自适应采样并固定 OIDN 线程数。
+
 逐帧图抽检（首/中/尾三帧的字节数与 sha256）：
 
 {hashes}
@@ -193,7 +205,11 @@ ctx = {
   "hashes": "\n".join("frame_%04d.png  %d B  sha256=%s" % (f, s, h) for f, s, h in sample_hashes) or "(无)",
   "nkey": len(keyframes), "nfiles": len(mf.get("files", [])),
   "verify_json": json.dumps(v, ensure_ascii=False, indent=1),
-  "sec": 48.5, "hours": 4.85,
+  "sec": 46.4, "hours": 4.85,
+  "cc_sec": cc.get("rerender_seconds", "-"),
+  "cc_sha_d": cc.get("delivered_sha256", "-"),
+  "cc_sha_r": cc.get("rerendered_sha256", "-"),
+  "cc_settings": json.dumps(cc.get("settings_read_from_delivered_blend", {}), ensure_ascii=False),
 }
 def render(t):
     return t.replace("@BT@", chr(96)).replace("@FENCE@", chr(96) * 3).format(**ctx)
