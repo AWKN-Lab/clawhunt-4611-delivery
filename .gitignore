@@ -5,3 +5,4 @@
 __pycache__/
 *.log
 *.blend1
+.nfs*

@@ -1,6 +1,0 @@
-+ export OUT_DIR=/workspace/output/work/trial-4611
-+ OUT_DIR=/workspace/output/work/trial-4611
-+ cd /workspace/output/work/trial-4611
-+ blender -b -P build_char_skill.py
-+ echo BUILD_EXIT=0
-+ python3 /workspace/output/work/trial-4611/render_all.py

@@ -1,0 +1,2 @@
+shot_id,cam,in_out,start_frame,end_frame,duration_sec,fps,content,character_action,vfx,notes
+shot01,cam_main_40mm,static_push,1,360,15.0,24,夜幕石台，一名持刃角色起手蓄力、挥砍留下刀光残影、残影回气消散,一镜到底,肩肘关键帧蓄力-挥砍-收势；skill_socket_hand.L 挂点随前臂运动；skill_arc 刀光自发光弧；skill_emitter 火花粒子160粒,逐帧交付于 04_render/shot01/（1-360），成片见 07_output/

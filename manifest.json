@@ -1,0 +1,123 @@
+{
+  "project": "trial-4611",
+  "clawhunt_problem_id": 4611,
+  "clawhunt_order": "ClawHunt #4611 Blender 工程征集（试做单）· 人物技能特效",
+  "generated_at": "2026-12-16T16:35:56Z",
+  "engine": "Blender 4.2.23 LTS / Cycles (CPU)",
+  "render_settings": {
+    "resolution": "1920x1080",
+    "fps": 24,
+    "samples": 16,
+    "denoise": "OpenImageDenoise",
+    "view_transform": "AgX",
+    "png_bit_depth": "16",
+    "frame_range": [
+      1,
+      360
+    ],
+    "output_path_in_blend": "//../04_render/shot01/frame_"
+  },
+  "final_duration_seconds": 15.0,
+  "frames_delivered": 1,
+  "frames_expected": 360,
+  "directory_layout": [
+    "01_project",
+    "02_assets",
+    "03_cache",
+    "04_render",
+    "05_edit",
+    "06_audio",
+    "07_output",
+    "08_preview",
+    "manifest.json",
+    "shotlist.csv"
+  ],
+  "rights": "see 02_assets/RIGHTS.md (all assets generated from scratch by script; no third-party material)",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2652,
+      "sha256": "c5c36a87e6eacedd41a8d7dd6cd430dadc9ede0bbc97f806571394329b5af9d1"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 461,
+      "sha256": "0add0889463247d7be54a94ddb57de9c64c0ad3d06e09bb9519e7e604a906bfc"
+    },
+    {
+      "path": "01_project/build_char_skill.py",
+      "bytes": 17240,
+      "sha256": "6f3955d474664cade4dd437bd573b9671590bcc7c0bee098f8ce7ff6a689c3a3"
+    },
+    {
+      "path": "01_project/char_skill.blend",
+      "bytes": 1044920,
+      "sha256": "7974d9d57255df330e94d2f69e3c4693d596b37fbd39317d86445dd15e0e9300"
+    },
+    {
+      "path": "01_project/make_edit_project.py",
+      "bytes": 1417,
+      "sha256": "68bf7c42b2787d8aca98a48eb0b68ff16e951590ff645e3a0e75076ebb649328"
+    },
+    {
+      "path": "01_project/package_4611.py",
+      "bytes": 8937,
+      "sha256": "d69fda043f54bec6c909f56dbc4e1a89e9c6783c1677ac734d5bec52bfcad7c4"
+    },
+    {
+      "path": "01_project/render_all.py",
+      "bytes": 2034,
+      "sha256": "6ef1e3912b7538f316cf56dd8b3520605a7a7578552053e4f517b3662a3848fd"
+    },
+    {
+      "path": "01_project/verify_blend.py",
+      "bytes": 4346,
+      "sha256": "b75124a3a5efe9d8582860ec8882255b35b67f40f7de6adbee0a25d74d5b4202"
+    },
+    {
+      "path": "02_assets/README.md",
+      "bytes": 367,
+      "sha256": "c5c8890621b8ccffc8110a96b4c4114203a47568371f4ab7974a8182ed322c3e"
+    },
+    {
+      "path": "02_assets/RIGHTS.md",
+      "bytes": 1669,
+      "sha256": "16cc4a35fde27ba0d84c7ab8eff7a547931135303bb2b17e3c16379b3813928d"
+    },
+    {
+      "path": "03_cache/README.md",
+      "bytes": 318,
+      "sha256": "45bdf0b729cb54fd49448a27d5973d39d8192d156b881f2fe657d12207b4ddb2"
+    },
+    {
+      "path": "04_render/shot01/frame_0072.png",
+      "bytes": 4530804,
+      "sha256": "7b58d47ae9ea7997ba58f9e3032944fa740d61fc6556203672a2ca7743dcd66d"
+    },
+    {
+      "path": "05_edit/char_skill_edit.blend",
+      "bytes": 1142944,
+      "sha256": "4fbe9893ed0892d6dcf1b833c112a5a1ff29cd927236d85432c2c9b61de01794"
+    },
+    {
+      "path": "06_audio/README.txt",
+      "bytes": 434,
+      "sha256": "372a8b82a5ab52e31c7e8da452082ff1685a28c0c11e31c9ddf4a2d979ef8d05"
+    },
+    {
+      "path": "08_preview/contact_sheet.png",
+      "bytes": 73819,
+      "sha256": "3966ec9bbb5c99a299f9b3b06e9c13d33ed1cbe0ddd9ec20097407b62b671635"
+    },
+    {
+      "path": "08_preview/preview_low_480p.mp4",
+      "bytes": 2597,
+      "sha256": "220af801788a8a4709f1861f451490d92259f6cfb7e06278226927ae5490f569"
+    },
+    {
+      "path": "08_preview/verify_output.json",
+      "bytes": 2360,
+      "sha256": "8550beea38fd6d68ed0a576752423dc4460dbfb7127c77758ce59ac3e81cdb0d"
+    }
+  ]
+}
