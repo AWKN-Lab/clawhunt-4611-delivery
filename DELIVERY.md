@@ -31,7 +31,7 @@
 | `08_preview/preview_low_480p.mp4` | 逐镜低码率小样 |
 | `08_preview/verify_output.json` | 工程事实核验逐字输出 |
 | `08_preview/keyframes_1080p/` | 全质量关键帧（1920×1080 / 16 采样），见第 4 节第 1 条 |
-| `manifest.json` | 工程与授权清单（逐文件 sha256） |
+| `manifest.json` | 工程与授权清单（仓内全部 402 个文件的逐文件 sha256；其中 render_settings 段记录的是**实际交付档** 1280x720 / 8 采样，全质量档 1920x1080 / 16 采样另见 full_quality_target_settings 段） |
 | `shotlist.csv` | 分镜表 |
 
 ## 2. 平台验收标准逐条对照（AC 原文逐条 + 我们的证据）

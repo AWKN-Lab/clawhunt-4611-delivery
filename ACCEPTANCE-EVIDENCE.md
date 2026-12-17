@@ -194,7 +194,7 @@ frame_0360.png  2040284 B  sha256=801842852979fd9fd89ba5282cbca62e78833de63fa2e1
 
 ## 证据 3 · 交付物清单与哈希
 
-manifest.json 覆盖 400 个文件，逐文件 sha256；本文件与 manifest 同源生成。
+manifest.json 覆盖 402 个文件（仓内全部文件，manifest.json 自身因自引用不列入），逐文件 sha256；本文件与 manifest 同源生成。两份文档的哈希与字节数以 manifest.json 中记录为准。
 
 ## 证据 4 · 权利文件
 
